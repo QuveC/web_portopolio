@@ -76,6 +76,7 @@ export default function App() {
       removeEventListener("resize", rootScale);
       document.removeEventListener("click", onClick);
       document.removeEventListener("error", onError, true);
+      console.log();
     };
   }, []);
 
