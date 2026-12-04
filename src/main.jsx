@@ -5,3 +5,4 @@ import "./editorial.css";
 
 // No <StrictMode>: the motion engine arms each section's springs once, imperatively.
 createRoot(document.getElementById("root")).render(<App />);
+console.log("App rendered");
