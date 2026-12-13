@@ -75,6 +75,11 @@ export const PROJECTS = [
     desc: "Restaurant-finder app designed for a Human–Computer Interaction (IMK) course: radar search around your location, restaurant details, saved places, ratings and full loading, empty and error states.",
     stack: ["Figma", "UI/UX", "Mobile"], cover: 2,
     screens: screens("eatradar", ["sign in & sign up", "home, restaurant detail & filter", "radar & map location", "saved, notifications & profile", "rating, edit account & sign-out dialogs", "loading, empty & 404 states"]) },
+  { slug: "shiftguard", title: "ShiftGuard", kind: "aiot · computer vision", tag: "esp32-cam · streamlit",
+    desc: "AIoT fatigue and microsleep monitor for shift workers: an ESP32-CAM streams the face to MediaPipe FaceLandmarker, which computes eye, mouth and head-pose features. A per-session-calibrated scikit-learn model classes each 3-second window as SAFE, LELAH or BAHAYA and drives LEDs, buzzer and relays, with a Streamlit dashboard for calibration, readiness checks, history, session reports and drowsiness patterns.",
+    stack: ["Python", "OpenCV", "MediaPipe", "scikit-learn", "Streamlit", "ESP32"], cover: 1, coverTop: true,
+    source: "https://github.com/QuveC/shiftguard_iot-data",
+    screens: screens("shiftguard", ["live monitoring", "live session", "live alerts", "calibration", "readiness check", "history", "history — session picker", "history — drowsiness & sensor charts", "session report", "session report — time per status", "session report — danger reasons", "my drowsiness pattern", "drowsiness pattern — sidebar", "drowsiness pattern — risk per hour", "drowsiness pattern — trends", "model metrics", "assistant", "settings", "iot hardware"]) },
 ];
 
 /* Experience — newest first, exactly as on the CV. No images: type does the work here. */
